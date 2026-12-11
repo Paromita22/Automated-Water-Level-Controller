@@ -31,14 +31,8 @@ Power Supply → IC 555 → BC547 → Relay (+1N4007) → Pump → Tank → Prob
 ## Results
 The prototype was built on a breadboard and tested with a submersible pump moving water between two containers. The pump started automatically when the level fell below the low probe and stopped when it reached the high probe, with no manual intervention.
 
-## Repository structure
-```
-images/   Photos of the working prototype
-report/   Project report and objectives-attainment report (PDF)
-```
+
 
 ## Future work
 Microcontroller-based control (e.g. Arduino) and IoT monitoring of the tank level.
 
-## Team
-Paromita Chanda, Shanjida Afrin, Nusrat Jahan
