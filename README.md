@@ -36,3 +36,5 @@ The prototype was built on a breadboard and tested with a submersible pump movin
 ## Future work
 Microcontroller-based control (e.g. Arduino) and IoT monitoring of the tank level.
 
+## Team
+Paromita Chanda, Shanjida Afrin, Nusrat Jahan
